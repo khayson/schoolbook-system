@@ -1,6 +1,12 @@
 # Schoolbook Supply System
 
-Ghana schoolbook wholesaler system: Laravel API + Filament admin, Flutter Android app.
+**Stock, orders and credit for a Ghana schoolbook wholesaler, replacing paper records.**
+
+The wholesaler sells in bulk to schools, often on credit or by instalments. The system keeps track of what is in stock, what was sold, who owes what and what profit was made.
+
+- **Android app** (Flutter) for the owner on the move: quick orders, scanning, stock lookup, payments, invoices and receipts
+- **Web admin** (Filament) for the desk: catalogue, stock-taking, pricing rules, returns, purchase orders and reports
+- **One set of business rules** (Laravel 13) behind both, so money and stock are calculated in one place
 
 ## Structure
 
